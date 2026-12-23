@@ -1,0 +1,63 @@
+{
+  "cli": {
+    "dataset": "polblogs",
+    "attack": "meta",
+    "budget": 25,
+    "seeds": [
+      10
+    ],
+    "epochs": 1,
+    "device": "cpu",
+    "data": "data",
+    "offline": true,
+    "check": false,
+    "out": "results/check",
+    "variant": "full",
+    "fusion": "mlp",
+    "mapping": "linear",
+    "svd": "transposed",
+    "lambda_1": 0.0005,
+    "lambda_2": 1.5,
+    "beta": 0.01,
+    "recon_k": 2.0,
+    "gate_c": 0.3
+  },
+  "params": {
+    "hidden": 16,
+    "dropout": 0.5,
+    "lr": 0.01,
+    "weight_decay": 0.0005,
+    "lambda_1": 0.0005,
+    "lambda_2": 1.5,
+    "lambda_alpha": 0.01,
+    "recon_k": 2.0,
+    "gate_c": 0.3,
+    "svd": "transposed",
+    "variant": "full",
+    "mapping": "linear",
+    "fusion": "mlp",
+    "lr_adj": 0.01,
+    "outer_steps": 1,
+    "inner_steps": 2,
+    "symmetric": false,
+    "debug": false,
+    "only_gcn": false,
+    "num_class": 2,
+    "epochs": 1,
+    "dataset": "polblogs"
+  },
+  "environment": {
+    "numpy": "1.26.4",
+    "torch": "2.5.1",
+    "networkx": "3.3",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.5.1",
+    "python": "3.12.16",
+    "cuda": null
+  },
+  "sha256": {
+    "polblogs.npz": "cd0983c2b1caa3bbe2703a4e316f97bb1dccd33f98800d3d8e4bbe51cc86941b",
+    "polblogs_meta_adj_0.25.npz": "855b846a97b0b85515ab36cd4c5a6f15b5e9ec91a76a1946d157fee7b2272a78"
+  },
+  "flips": 4178
+}
