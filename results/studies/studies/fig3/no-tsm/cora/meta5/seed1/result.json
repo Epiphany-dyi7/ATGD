@@ -1,0 +1,10 @@
+{
+  "seed": 1,
+  "test_pct": 30.935613682092555,
+  "validation_best_pct": 30.120481927710845,
+  "seconds": 1.2021752500004368,
+  "fit_seconds": 1.078331041000638,
+  "seconds_per_epoch": 1.078331041000638,
+  "peak_cuda_bytes": null,
+  "svd_fallbacks": 1
+}

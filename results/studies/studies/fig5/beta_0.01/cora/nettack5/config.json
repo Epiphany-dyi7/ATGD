@@ -1,0 +1,65 @@
+{
+  "cli": {
+    "dataset": "cora",
+    "attack": "nettack",
+    "budget": 5,
+    "seeds": [
+      1
+    ],
+    "epochs": 1,
+    "device": "cpu",
+    "data": "data",
+    "offline": true,
+    "check": false,
+    "out": "results/studies/fig5/beta_0.01",
+    "variant": "full",
+    "fusion": "mlp",
+    "mapping": "linear",
+    "svd": "legacy",
+    "lambda_1": 0.0005,
+    "lambda_2": 1.5,
+    "beta": 0.01,
+    "recon_k": 2.0,
+    "gate_c": 0.3
+  },
+  "params": {
+    "hidden": 16,
+    "dropout": 0.5,
+    "lr": 0.01,
+    "weight_decay": 0.0005,
+    "lambda_1": 0.0005,
+    "lambda_2": 1.5,
+    "lambda_alpha": 0.01,
+    "recon_k": 2.0,
+    "gate_c": 0.3,
+    "svd": "legacy",
+    "variant": "full",
+    "mapping": "linear",
+    "fusion": "mlp",
+    "lr_adj": 0.01,
+    "outer_steps": 1,
+    "inner_steps": 2,
+    "symmetric": false,
+    "debug": false,
+    "only_gcn": false,
+    "num_class": 7,
+    "epochs": 1,
+    "dataset": "cora"
+  },
+  "environment": {
+    "numpy": "1.26.4",
+    "torch": "2.5.1",
+    "networkx": "3.3",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.5.1",
+    "python": "3.12.16",
+    "cuda": null
+  },
+  "sha256": {
+    "cora.npz": "398a5c8f949a4f2a3c8fb248f777d2756c654de714762d6a18c04eaa19a96271",
+    "cora_nettack_adj_5.0.npz": "f0e64db018d3278ecba60a999091b9f3c1bab0b5a07a3bf3e97995cfaa5e71ef",
+    "cora_prognn_splits.json": "40a3e7e4025c349095d425c597a9db53b2ddd2437f0d5ccf7b46417d912f1db0",
+    "cora_nettacked_nodes.json": "09ac6e4debd2c0dd4288e1130349da6547bfe971864a82d717e782f2f7953cbf"
+  },
+  "flips": 415
+}
