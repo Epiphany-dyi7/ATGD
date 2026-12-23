@@ -1,0 +1,65 @@
+{
+  "cli": {
+    "dataset": "citeseer",
+    "attack": "nettack",
+    "budget": 1,
+    "seeds": [
+      1
+    ],
+    "epochs": 1,
+    "device": "cpu",
+    "data": "data",
+    "offline": true,
+    "check": false,
+    "out": "results/check",
+    "variant": "full",
+    "fusion": "mlp",
+    "mapping": "linear",
+    "svd": "legacy",
+    "lambda_1": 0.0005,
+    "lambda_2": 1.5,
+    "beta": 0.01,
+    "recon_k": 2.0,
+    "gate_c": 0.3
+  },
+  "params": {
+    "hidden": 16,
+    "dropout": 0.5,
+    "lr": 0.01,
+    "weight_decay": 0.0005,
+    "lambda_1": 0.0005,
+    "lambda_2": 1.5,
+    "lambda_alpha": 0.01,
+    "recon_k": 2.0,
+    "gate_c": 0.3,
+    "svd": "legacy",
+    "variant": "full",
+    "mapping": "linear",
+    "fusion": "mlp",
+    "lr_adj": 0.01,
+    "outer_steps": 1,
+    "inner_steps": 2,
+    "symmetric": false,
+    "debug": false,
+    "only_gcn": false,
+    "num_class": 6,
+    "epochs": 1,
+    "dataset": "citeseer"
+  },
+  "environment": {
+    "numpy": "1.26.4",
+    "torch": "2.5.1",
+    "networkx": "3.3",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.5.1",
+    "python": "3.12.16",
+    "cuda": null
+  },
+  "sha256": {
+    "citeseer.npz": "36e9a5bbe84eaa0c3c6b226f8b27450bb79246a5df22c375b3bacddb856efa8e",
+    "citeseer_nettack_adj_1.0.npz": "54c2c3aa78ec07665abd60fb24efd8a0eb1ec7ee012cdcea624b344488091c31",
+    "citeseer_prognn_splits.json": "12ab5787371b8826691d0c6f33ba7c250dff2754a0f571578bc83920594bb9a3",
+    "citeseer_nettacked_nodes.json": "a9911a5de538cfa856322d76d2095384d4c3a32aa3ff828b37365c6c247ed868"
+  },
+  "flips": 63
+}

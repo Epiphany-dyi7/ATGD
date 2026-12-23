@@ -1,0 +1,60 @@
+{
+  "schema": "atgd-het.frozen-comparison.v1",
+  "frozen_at": "2026-08-02T13:13:54+08:00",
+  "selection_rule": "validation accuracy only; test metrics not read before this manifest",
+  "dataset": "snap-patents",
+  "attack": "MetaAttack",
+  "attack_rate": 0.15,
+  "seed": 15,
+  "phase_after_freeze": "test",
+  "common": {
+    "epochs": 120,
+    "min_epochs": 30,
+    "patience": 25,
+    "hidden": 64,
+    "dropout": 0.5,
+    "lr": 0.003,
+    "weight_decay": 0.001,
+    "grad_clip": 5.0,
+    "relation_strength": 0.0,
+    "backbone": "HeterophilyFilterBank",
+    "backbone_parameters_per_instance": 33856
+  },
+  "atgd": {
+    "branch_classification_weight": 0.25,
+    "authenticity_weight": 0.2,
+    "relation_weight": 0.15,
+    "gate_prior_weight": 0.1,
+    "fusion_prior_weight": 0.05,
+    "adjacency_warmup": 10,
+    "svt_rank": 16,
+    "svt_every": 20,
+    "validation_accuracy": 0.4780701754385965,
+    "validation_result": "atgd_het/results/validation/validation_atgd_meta_r0.15_s15_frozen_h64d50lr3.json",
+    "validation_result_sha256": "29a2a0acea2d3c6d5cee0199c6c5c85af1f63bee01782637dd936cfae5a33efd"
+  },
+  "wgtl_same_backbone": {
+    "variant": "WGTL-SB comparator (local/global PI, attention, topology loss)",
+    "pi_pool_size": 5,
+    "topology_loss_weight": 0.001,
+    "topology_source": "poisoned",
+    "validation_accuracy": 0.4758771929824561,
+    "validation_result": "atgd_het/results/validation/validation_wgtl_meta_r0.15_s15_frozen_h64d50lr3.json",
+    "validation_result_sha256": "0c1fabb91131856827bec9f85d41d76e4561fe1b9cd6a0aaf15c0dfed1b87e72"
+  },
+  "artifacts": {
+    "graph_fingerprint": "d1d844ea7a8dfc3cf447d7e457cbf77120550981ca205f9a10886e08bb5acd3f",
+    "attacked_graph_sha256": "0e893f61f9a3c02018f9facf3f3c19265a3d8089d9adedf1fe6d5c6e61082dca",
+    "attack_file_sha256": "81533a7faa035fa34a9ee7c99e528654a571289a9780b0eb9f3cbac3f85606e4",
+    "split_manifest_sha256": "7e3f7072840a23ec0bfd12c170ea46ba15a60feefd15109479d2b6c898653286",
+    "poisoned_local_pi_sha256": "26e92cc94a4a9057a00b27b5aa8ee4d03666becbab1cb47c70466d0999ebbcfc",
+    "poisoned_global_pi_sha256": "a35b6037be0b2bbd6fa5935362866fba18e8e763c2615056f7105f313730a38e",
+    "local_pi_is_degenerate": false,
+    "global_pi_is_degenerate": true
+  },
+  "code_sha256": {
+    "model.py": "8b4dcb332b3c50d175c1c31653da467835f1fb783f4556134735bf121ee604f7",
+    "training.py": "ec13e2a4d8552bca71d6d8d625b61efab7923c35bd2a1e030d8540ceb5c02e14",
+    "run_meta_experiment.py": "0c3a41bbe86a1c56545634087cb1ea490a3e42b9dd1a8ee961dc9883325c5542"
+  }
+}

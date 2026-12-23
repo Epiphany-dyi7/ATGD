@@ -1,0 +1,41 @@
+"""Heterophily-aware extension that retains the original ATGD identity."""
+
+from .model import (
+    ATGDHet,
+    ATGDHetConfig,
+    ATGDHetOutput,
+    AdjacencyLossTerms,
+    DenseAdjacencyConfig,
+    DenseAdjacencyEstimator,
+    EdgeScores,
+    HeterophilyFilterBank,
+    HeterophilyFilterConfig,
+    SVTDiagnostics,
+    TSMConfig,
+    TopologySensitivityModule,
+    canonical_incident_sum,
+    canonicalize_undirected_edges,
+    randomized_truncated_svt,
+    symmetric_normalized_propagate,
+    validate_canonical_undirected_edges,
+)
+
+__all__ = [
+    "ATGDHet",
+    "ATGDHetConfig",
+    "ATGDHetOutput",
+    "AdjacencyLossTerms",
+    "DenseAdjacencyConfig",
+    "DenseAdjacencyEstimator",
+    "EdgeScores",
+    "HeterophilyFilterBank",
+    "HeterophilyFilterConfig",
+    "SVTDiagnostics",
+    "TSMConfig",
+    "TopologySensitivityModule",
+    "canonical_incident_sum",
+    "canonicalize_undirected_edges",
+    "randomized_truncated_svt",
+    "symmetric_normalized_propagate",
+    "validate_canonical_undirected_edges",
+]
