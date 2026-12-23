@@ -2,8 +2,7 @@
 
 **When Structure Speaks: A Causality-Motivated Topology Defense for Graph Neural Networks in IoT Systems**
 
-Yiqi Deng, Chen Yi, Wei Dai, Dawei Li, and Guoai Xu<br>
-*IEEE Internet of Things Journal*, 2026
+*IEEE Internet of Things Journal*, 2027
 
 [中文复现指南](README.zh-CN.md) · [Paper](https://doi.org/10.1109/JIOT.2026.3764394) · [Reproduction guide](docs/REPRODUCTION.md) · [Supplementary experiments](docs/SUPPLEMENT.md) · [Validation results](docs/VALIDATION.md) · [Citation](#citation)
 
@@ -103,7 +102,7 @@ If you use ATGD in your research, please cite the paper.
   author  = {Deng, Yiqi and Yi, Chen and Dai, Wei and Li, Dawei and Xu, Guoai},
   title   = {When Structure Speaks: A Causality-Motivated Topology Defense for Graph Neural Networks in {IoT} Systems},
   journal = {IEEE Internet of Things Journal},
-  year    = {2026},
+  year    = {2027},
   doi     = {10.1109/JIOT.2026.3764394}
 }
 ```
