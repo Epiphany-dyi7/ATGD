@@ -1,0 +1,60 @@
+{
+  "cora": {
+    "clean": {
+      "budget": 0,
+      "alpha": -0.5,
+      "beta": 2,
+      "k": 1,
+      "jt": 0.0,
+      "cos": 0.1,
+      "source_budget": 0
+    },
+    "meta15": {
+      "budget": 15,
+      "alpha": 0.6,
+      "beta": 2,
+      "k": 7,
+      "jt": 0.03,
+      "cos": 0.2,
+      "source_budget": 15
+    },
+    "meta25": {
+      "budget": 25,
+      "alpha": 0.6,
+      "beta": 2,
+      "k": 7,
+      "jt": 0.03,
+      "cos": 0.25,
+      "source_budget": 20
+    }
+  },
+  "citeseer": {
+    "clean": {
+      "budget": 0,
+      "alpha": -0.5,
+      "beta": 2,
+      "k": 3,
+      "jt": 0.0,
+      "cos": 0.1,
+      "source_budget": 0
+    },
+    "meta15": {
+      "budget": 15,
+      "alpha": -0.1,
+      "beta": 2,
+      "k": 5,
+      "jt": 0.04,
+      "cos": 0.1,
+      "source_budget": 15
+    },
+    "meta25": {
+      "budget": 25,
+      "alpha": 0.1,
+      "beta": 2,
+      "k": 5,
+      "jt": 0.03,
+      "cos": 0.1,
+      "source_budget": 20
+    }
+  }
+}
